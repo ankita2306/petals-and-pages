@@ -1,0 +1,31 @@
+services:
+  database:
+    image: mysql:8.4
+    environment:
+      MYSQL_DATABASE: petals
+      MYSQL_USER: ${DATABASE_USERNAME:-petals}
+      MYSQL_PASSWORD: ${DATABASE_PASSWORD:?Set a strong database password}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?Set a different strong root password}
+    volumes:
+      - mysql-data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h localhost --silent"]
+      interval: 10s
+      retries: 15
+    restart: unless-stopped
+  app:
+    build: .
+    env_file: .env
+    environment:
+      SPRING_PROFILES_ACTIVE: prod
+      DATABASE_URL: jdbc:mysql://database:3306/petals?connectionTimeZone=UTC
+      DATABASE_USERNAME: ${DATABASE_USERNAME:-petals}
+      DATABASE_PASSWORD: ${DATABASE_PASSWORD:?Set a strong database password}
+    ports:
+      - "127.0.0.1:8080:8080"
+    depends_on:
+      database:
+        condition: service_healthy
+    restart: unless-stopped
+volumes:
+  mysql-data:

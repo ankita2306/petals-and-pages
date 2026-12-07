@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#234c3d">
+  <meta name="description" content="Petals & Pages: a neighbourhood bookshop, reading room and flower counter in Sector 46, Gurugram.">
+  <title>Petals & Pages | A little room for lovely things</title>
+  <link rel="icon" href="/art/flower.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/app.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="announcement">A neighbourhood bookshop. A flower-filled pause. <span>Sector 46, Gurugram</span></div>
+  <header class="header">
+    <a class="brand" href="#" aria-label="Petals and Pages home"><span class="brand-mark" aria-hidden="true">*</span><span>petals <i>&amp;</i> pages<small>BOOKS. BLOOMS. BELONGING.</small></span></a>
+    <nav aria-label="Main navigation">
+      <a href="#catalogue" data-browse="BOOK">The bookshelves</a>
+      <a href="#catalogue" data-browse="FLOWERS">Flower counter</a>
+      <a href="#visit">Stay a while</a>
+    </nav>
+    <div class="header-actions">
+      <button class="text-button" id="account-button">Sign in</button>
+      <button class="text-button" id="admin-button" hidden>Store desk</button>
+      <button class="bag-button" id="cart-button" aria-label="Open shopping bag">Bag <span id="bag-count">0</span></button>
+    </div>
+  </header>
+  <main id="main">
+    <div id="demo-notice" class="demo-notice" hidden>Preview catalogue: sample products and prices, not live stock. Payments require the store's own provider setup.</div>
+    <section class="hero shell">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="tiny-flower" aria-hidden="true">*</span> YOUR NEW FAVOURITE LITTLE CORNER</p>
+        <h1>Good stories.<br>Fresh flowers.<br><em>Slow afternoons.</em></h1>
+        <p>A book to get lost in. A bunch to brighten someone's day. A quiet seat that feels a little like home.</p>
+        <div class="actions"><a href="#catalogue" class="button">Find your next read <span aria-hidden="true">&rarr;</span></a><a href="#visit" class="underlink">Come, stay a while</a></div>
+        <div class="hero-note"><span class="leaf-dot" aria-hidden="true"></span> Rooted in Gurugram. Stories travelling across India.</div>
+      </div>
+      <div class="hero-art">
+        <div class="art-caption">THE ART OF<br><i>taking your time.</i></div>
+        <img src="/art/still-life.svg" width="640" height="570" alt="An original illustration of a vase of flowers beside a stack of books and a cup of tea.">
+        <div class="art-note"><span aria-hidden="true">*</span> Pick a book.<br>Pick a bloom.<br>Make a little room.</div>
+        <span class="art-label">A SMALL STORE. A WHOLE LOT OF HEART.</span>
+      </div>
+    </section>
+    <div class="promise-strip"><span>Books to buy &amp; borrow</span><b aria-hidden="true">*</b><span>Fresh, thoughtfully gathered blooms</span><b aria-hidden="true">*</b><span>Your own quiet reading corner</span><b aria-hidden="true">*</b><span>Little gifts, big feelings</span></div>
+    <section class="shell section" id="catalogue" aria-labelledby="catalogue-title">
+      <div class="section-top"><div><p class="eyebrow">THE GOOD-STUFF SHELF</p><h2 id="catalogue-title">Something for <em>your kind of day.</em></h2></div><p>Keep it forever, borrow it for a chapter of your life,<br>or send a little happiness someone else's way.</p></div>
+      <div class="catalogue-controls">
+        <div class="tabs" role="group" aria-label="Catalogue categories"><button class="active" data-kind="ALL" aria-pressed="true">Everything lovely</button><button data-kind="BOOK" aria-pressed="false">Books</button><button data-kind="FLOWERS" aria-pressed="false">Flowers &amp; bouquets</button></div>
+        <div class="search-controls"><label class="sr-only" for="search">Search by title or author</label><input id="search" type="search" placeholder="A title, an author, a feeling..."><label class="sr-only" for="genre">Genre or occasion</label><select id="genre"><option value="">All genres &amp; occasions</option></select><label class="sr-only" for="sort">Sort catalogue</label><select id="sort"><option value="curated">Shelf order</option><option value="price">Price: low to high</option><option value="rent">Available to rent</option></select></div>
+      </div>
+      <p class="catalogue-count" id="catalogue-count" role="status"></p>
+      <div id="products" class="product-grid"><p class="empty">Opening the bookshelves...</p></div>
+      <div class="recommendation"><div><span class="eyebrow">A LITTLE NUDGE, IF YOU NEED ONE</span><h3>Not sure where to begin?</h3><p>Choose your mood. We'll find matching reads from our shelves.</p></div><div class="mood-buttons"><button data-mood="Comfort reads">A little comfort</button><button data-mood="Mystery">One more chapter</button><button data-mood="Romance">Something romantic</button><button data-mood="Mindful living">A quieter mind</button></div></div>
+    </section>
+    <section class="flower-story">
+      <div class="shell flower-story-inner"><div class="flower-illustration"><img src="/art/flower.svg" width="220" height="240" alt="An illustrated pink flower with green leaves."><span>GROWN TO MAKE<br><i>someone smile.</i></span></div><div><p class="eyebrow">FROM OUR FLOWER COUNTER</p><h2>Some things are better<br>said <em>with flowers.</em></h2><p>For birthdays, new beginnings, ordinary Tuesdays and every beautiful “just because”. Choose a bouquet, add a personal note, and let a little kindness bloom.</p><a class="button light" href="#catalogue" data-browse="FLOWERS">Pick a little happiness <span aria-hidden="true">&rarr;</span></a><small>Fresh blooms for pickup in Sector 46. Local delivery where enabled.<br>Seasonal varieties may vary; the store will confirm substitutions.</small></div></div>
+    </section>
+    <section id="visit" class="shell section visit">
+      <div class="visit-copy"><p class="eyebrow">YOUR UNHURRIED HOUR</p><h2>Not every visit<br>needs <em>a shopping bag.</em></h2><p>Bring your curiosity. Find a seat among the shelves and flowers. Read a few pages, discover an unexpected favourite, or simply slow down.</p><div class="visit-details"><div><span>FIND US</span><strong id="store-address">Sector 46, Gurugram</strong></div><div><span>READING HOURS</span><strong>10 am &ndash; 8 pm IST</strong></div><div><span>MAKE YOURSELF AT HOME</span><strong>12 seats &middot; one-hour slots</strong></div></div><p class="fine-print">Seat reservations are free. Up to 4 people per booking. Book up to 30 days ahead. Rentals are collected and returned in store.</p></div>
+      <form id="booking-form" class="booking-card"><span class="eyebrow">A CHAIR WITH YOUR NAME ON IT</span><h3>Save your little corner.</h3><label for="booking-day">When shall we see you?</label><input type="date" id="booking-day" name="day" required><label for="booking-hour">Your reading hour (IST)</label><select id="booking-hour" name="hour" required><option value="">Choose a date first</option></select><label for="booking-seats">How many readers?</label><select id="booking-seats" name="seats"><option value="1">Just me</option><option value="2">Two of us</option><option value="3">Three readers</option><option value="4">Four readers</option></select><button class="button" type="submit">Reserve a seat <span aria-hidden="true">&rarr;</span></button><p class="fine-print">Sign in to reserve. Cancel before the slot starts from your account.</p></form>
+    </section>
+    <section id="account-section" class="shell section account-section" hidden><div class="section-top"><div><p class="eyebrow">YOUR LITTLE COLLECTION</p><h2>Your orders <em>&amp; afternoons.</em></h2></div><button id="logout-button" class="outline-button">Sign out</button></div><div id="account-content"></div></section>
+    <section id="admin-section" class="shell section admin-section" hidden><div class="section-top"><div><p class="eyebrow">THE STORE DESK</p><h2>Behind <em>the lovely things.</em></h2></div><button class="button" id="new-product">Add a product</button></div><p class="fine-print">Stock counts are available units, excluding reserved, sold and rented units. Carrier creation does not book an AWB or pickup: finish those steps in Shiprocket before dispatch. REQUESTING / REVIEW_REQUIRED needs provider reconciliation, not blind retries.</p><div class="tabs"><button class="active" data-admin-tab="products">Inventory</button><button data-admin-tab="orders">Orders &amp; rentals</button><button data-admin-tab="bookings">Reading room</button></div><div id="admin-content"></div></section>
+    <section class="closing-note shell"><span aria-hidden="true">*</span><p>A good book. A fresh flower. A familiar hello.<br><em>Sometimes, that's everything.</em></p></section>
+  </main>
+  <footer class="footer"><div class="shell footer-top"><a class="brand" href="#"><span class="brand-mark" aria-hidden="true">*</span><span>petals <i>&amp;</i> pages<small>A LITTLE ROOM FOR LOVELY THINGS.</small></span></a><p>An independent bookshop, reading room<br>and flower counter in Sector 46, Gurugram.</p><div><button class="text-button" data-policy="delivery">Delivery &amp; rentals</button><button class="text-button" data-policy="privacy">Privacy &amp; care</button></div></div><div class="shell footer-bottom"><span>&copy; <span id="year"></span> Petals &amp; Pages</span><span>Made for slower days and brighter corners.</span></div></footer>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <dialog id="auth-dialog"><div class="dialog-top"><h2 id="auth-title">Welcome <em>back.</em></h2><button class="close-button" data-close="auth-dialog" aria-label="Close account dialog">&times;</button></div><form id="auth-form"><label id="name-label" hidden>Your name<input name="name" autocomplete="name" maxlength="80"></label><label>Email address<input name="email" type="email" autocomplete="username" required maxlength="200"></label><label>Password<input name="password" type="password" autocomplete="current-password" required maxlength="72"></label><p class="form-error" id="auth-error" role="alert"></p><button class="button" type="submit">Sign in</button><button class="text-button" type="button" id="auth-toggle">New here? Make yourself at home</button><p class="fine-print">Use at least 12 characters for a new password. Never reuse your work or banking password.</p></form></dialog>
+  <dialog id="cart-dialog" class="wide-dialog"><div class="dialog-top"><h2>Your little <em>bag.</em></h2><button class="close-button" data-close="cart-dialog" aria-label="Close shopping bag">&times;</button></div><div id="cart-items"></div><form id="checkout-form"><div class="form-grid"><label>How would you like your order?<select name="fulfilment" id="fulfilment"><option value="PICKUP">Collect at the Gurugram store</option><option value="DELIVERY">Deliver to my address</option></select></label><label>Mobile number<input name="phone" type="tel" placeholder="+919876543210" pattern="\+91[6-9][0-9]{9}" required maxlength="13" autocomplete="tel"></label></div><div class="form-grid" id="address-fields" hidden><label class="full">Street address<input name="address" maxlength="200" autocomplete="street-address"></label><label>City<input name="city" maxlength="80" autocomplete="address-level2"></label><label>State<input name="region" maxlength="80" autocomplete="address-level1"></label><label>Pincode<input name="pincode" inputmode="numeric" pattern="[1-9][0-9]{5}" maxlength="6" autocomplete="postal-code"></label></div><label>A little note for the recipient (optional)<textarea name="giftMessage" maxlength="400" rows="2" placeholder="Some things are worth writing down."></textarea></label><div id="cart-totals"></div><p class="fine-print">Rentals: 7, 14 or 30 days, pickup and return in store; refundable deposit per copy. Rental time starts at collection. Book delivery depends on courier serviceability. Flowers use local delivery only. Payment reserves stock for 15 minutes; final amounts are calculated by the server.</p><label class="check-label"><input type="checkbox" required> I agree to the delivery, rental and privacy terms. Send order updates to my provided email and phone.</label><p id="checkout-error" class="form-error" role="alert"></p><button class="button" type="submit" id="checkout-button">Continue to secure payment <span aria-hidden="true">&rarr;</span></button></form></dialog>
+  <dialog id="product-dialog" class="wide-dialog"><div class="dialog-top"><h2>A lovely <em>addition.</em></h2><button class="close-button" data-close="product-dialog" aria-label="Close product editor">&times;</button></div><form id="product-form"><input type="hidden" name="id"><div class="form-grid"><label>Title<input name="title" required maxlength="120"></label><label>Author / maker<input name="author" maxlength="100"></label><label>Type<select name="kind"><option>BOOK</option><option>FLOWER</option><option>BOUQUET</option></select></label><label>Genre / occasion<input name="genre" required maxlength="50"></label><label class="full">Description<textarea name="description" required maxlength="1500"></textarea></label><label>Selling price (INR)<input name="price" type="number" step=".01" min="1" max="100000" required></label><label>Daily rental price (INR)<input name="rent" type="number" step=".01" min="0" max="1000" value="0" required></label><label>Available sale stock<input name="stock" type="number" min="0" max="10000" value="0" required></label><label>Available rental stock<input name="rentalStock" type="number" min="0" max="10000" value="0" required></label><label>Cover colour<select name="colour"><option value="sage">Sage</option><option value="rose">Rose</option><option value="ochre">Ochre</option><option value="lavender">Lavender</option><option value="cream">Cream</option></select></label><label class="check-label"><input name="active" type="checkbox" checked> Visible in the shop</label></div><p id="product-error" class="form-error" role="alert"></p><button class="button" type="submit">Save product</button></form></dialog>
+  <dialog id="policy-dialog"><div class="dialog-top"><h2 id="policy-title">Good to know.</h2><button class="close-button" data-close="policy-dialog" aria-label="Close information">&times;</button></div><div id="policy-content" class="policy-copy"></div></dialog>
+</body>
+</html>

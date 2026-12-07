@@ -31,3 +31,14 @@ build/
 
 ### VS Code ###
 .vscode/
+data/
+.env
+.env.*
+!.env.example
+.tools/
+.m2/
+*.log
+.DS_Store
+node_modules/
+test-results/
+playwright-report/

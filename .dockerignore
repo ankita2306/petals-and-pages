@@ -1,0 +1,11 @@
+.git
+.env
+.env.*
+!.env.example
+.m2
+.tools
+data
+target
+node_modules
+test-results
+playwright-report
